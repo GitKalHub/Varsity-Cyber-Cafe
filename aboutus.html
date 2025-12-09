@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Varsity Cyber Café</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* Define colors for quick reference (Cyan is #00FFFF) */
+        :root {
+            --primary-color: #00FFFF;
+            --bg-dark: #0d0d0d;
+            --bg-medium: #1f1f1f;
+            --bg-light: #111111;
+            --secondary-text-color: #ccc;
+        }
+
+        .page-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-top: 20px;
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .about-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .about-content h3 {
+            color: var(--primary-color);
+            font-size: 2em;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--bg-medium);
+            padding-bottom: 5px;
+        }
+
+        .about-content p {
+            color: var(--secondary-text-color);
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .image-container {
+            border-radius: 10px;
+            overflow: hidden;
+            border: 3px solid var(--primary-color);
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+        }
+        
+        /* Placeholder for a cool image */
+        .image-container img {
+            width: 100%;
+            display: block;
+            transition: transform 0.3s;
+        }
+
+        .image-container img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Mission/Vision Section */
+        .mission-vision {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 10px;
+            /* FIX: Incomplete rgba() value fixed to 0.2 */
+            border: 1px solid rgba(0, 255, 255, 0.2); 
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+        }
+
+        .mission-vision h4 {
+            color: #fff;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .mission-vision i {
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+
+        /* Secondary CTA at the bottom */
+        .secondary-cta {
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--bg-medium);
+            border-radius: 10px;
+            margin-top: 50px;
+            border: 1px solid var(--primary-color);
+        }
+
+        .secondary-cta h3 {
+            color: var(--primary-color);
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Varsity Cyber Café</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aboutus.html" class="active">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <h2 class="page-title">About Varsity Cyber Café</h2>
+
+        <section class="about-grid">
+            <div class="about-content">
+                <h3>Our Story</h3>
+                <p>
+                    Founded in 2025, Varsity Cyber Café was born from a passion for competitive gaming and a need for a top-tier digital hub near campus. We quickly grew into the go-to destination for students and enthusiasts alike, providing a modern, comfortable, and high-performance environment for all things digital.
+                </p>
+                <p>
+                    Our commitment is simple: provide the best hardware, the fastest connection, and the most supportive community. Whether you're grinding ranks in your favorite game, collaborating on a project, or just chilling with friends, Varsity is your second home.
+                </p>
+            </div>
+            <div class="image-container">
+                <img src="https://via.placeholder.com/500x350/1f1f1f/00FFFF?text=Our+Space" alt="Interior view of the cyber café with gaming stations.">
+            </div>
+        </section>
+
+        <section style="margin-top: 50px;">
+            <h3 class="section-heading" style="color: #fff; border-bottom: 2px solid var(--primary-color);">Our Commitments</h3>
+
+            <div style="display: flex; gap: 30px; flex-wrap: wrap; justify-content: center;">
+                <div class="mission-vision" style="flex-basis: 45%;">
+                    <h4><i class="fas fa-bullseye"></i> Our Mission</h4>
+                    <p>
+                        To provide the ultimate digital experience for our community. We strive to be more than just a café; we are a center for competitive gaming, collaborative projects, and technological excellence.
+                    </p>
+                </div>
+                <div class="mission-vision" style="flex-basis: 45%;">
+                    <h4><i class="fas fa-users"></i> Our Community</h4>
+                    <p>
+                        Our customers are the heart of Varsity. We foster an inclusive and supportive environment for everyone, from casual players to professional teams. Events, tournaments, and study groups are a regular part of life here.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="secondary-cta">
+            <h3>Ready to join the Varsity community?</h3>
+            <p style="color: #ccc; margin-bottom: 25px;">Check out our services or stop by and say hello!</p>
+            
+            <a href="services.html" class="cta-button cta-secondary" style="margin-right: 15px;">
+                <i class="fas fa-list-ul"></i> View Services
+            </a>
+            <a href="contact.html" class="cta-button">
+                <i class="fas fa-headset"></i> Contact Us
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="footer-copyright">&copy; 2025 Varsity Cyber Café. All rights reserved.</p>
+        <div class="footer-social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>

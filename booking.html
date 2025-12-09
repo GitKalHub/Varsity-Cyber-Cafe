@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Varsity Cyber Café</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Varsity Cyber Café</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="booking.html" class="active">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-content-booking">
+
+        <div class="booking-container cinema-style">
+            <h2 style="margin-bottom: 5px;">Reserve Your Station</h2>
+            <p class="secondary-info">Select your desired PC or Private Room below.</p>
+            
+            <form id="bookingForm" class="booking-form-cinema">
+                
+                <div class="booking-filter-bar">
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="time">Time Slot (Start Time)</label>
+                        <select id="time" name="time" required>
+                            <option value="" disabled selected>Select Time</option>
+                            </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="duration">Duration (Hours)</label>
+                        <select id="duration" name="duration" required>
+                            <option value="" disabled selected>Select Duration</option>
+                            </select>
+                    </div>
+                </div>
+
+                <div class="seat-map-wrapper">
+                    <div class="screen-indicator">
+                        <i class="fas fa-cash-register"></i> Check-in & Snacks Counter
+                    </div>
+
+                    <div class="cafe-layout">
+                        
+                        <div class="zone-section">
+                            <h4><i class="fas fa-lock"></i> Private Team Rooms (5 PCs / Room) - RM 35/hour</h4>
+                            <div class="private-zone">
+                                <div class="room-unit available" data-type="team-room" data-station="TRA" data-pcs="5">
+                                    <h5>Team Room Alpha (TRA)</h5>
+                                    <p>Ideal for 5 players & strategy sessions</p>
+                                    <p style="color: var(--primary-color);">5 PCs Included</p>
+                                </div>
+                                <div class="room-unit booked" data-type="team-room" data-station="TRB" data-pcs="5">
+                                    <h5>Team Room Beta (TRB)</h5>
+                                    <p>Booked until 6 PM today.</p>
+                                    <p style="color: var(--seat-booked); font-weight: bold;">5 PCs Booked</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="zone-section">
+                            <h4><i class="fas fa-star"></i> Premium Zone (Tier 1 PCs - 8 Stations) - RM 7/hour</h4>
+                            <div class="desk-bank">
+                                <div class="seat-row" data-row-id="P1">
+                                    <div class="seat available" data-type="premium" data-station="P01">P01</div>
+                                    <div class="seat available" data-type="premium" data-station="P02">P02</div>
+                                    <div class="seat available" data-type="premium" data-station="P03">P03</div>
+                                    <div class="seat booked" data-type="premium" data-station="P04">P04</div>
+                                </div>
+                                <div class="seat-row" data-row-id="P2">
+                                    <div class="seat available" data-type="premium" data-station="P05">P05</div>
+                                    <div class="seat available" data-type="premium" data-station="P06">P06</div>
+                                    <div class="seat available" data-type="premium" data-station="P07">P07</div>
+                                    <div class="seat available" data-type="premium" data-station="P08">P08</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="zone-section">
+                            <h4><i class="fas fa-desktop"></i> Standard Gaming Zone (Tier 2 PCs - 20 Stations) - RM 4/hour</h4>
+                            <div class="desk-bank">
+                                <div class="seat-row" data-row-id="S1">
+                                    <div class="seat available" data-type="standard" data-station="S01">S01</div>
+                                    <div class="seat available" data-type="standard" data-station="S02">S02</div>
+                                    <div class="seat available" data-type="standard" data-station="S03">S03</div>
+                                    <div class="seat booked" data-type="standard" data-station="S04">S04</div>
+                                    <div class="seat available" data-type="standard" data-station="S05">S05</div>
+                                    <div class="seat available" data-type="standard" data-station="S06">S06</div>
+                                    <div class="seat available" data-type="standard" data-station="S07">S07</div>
+                                    <div class="seat available" data-type="standard" data-station="S08">S08</div>
+                                    <div class="seat available" data-type="standard" data-station="S09">S09</div>
+                                    <div class="seat available" data-type="standard" data-station="S10">S10</div>
+                                </div>
+                                <div class="seat-row" data-row-id="S2">
+                                    <div class="seat available" data-type="standard" data-station="S11">S11</div>
+                                    <div class="seat available" data-type="standard" data-station="S12">S12</div>
+                                    <div class="seat available" data-type="standard" data-station="S13">S13</div>
+                                    <div class="seat available" data-type="standard" data-station="S14">S14</div>
+                                    <div class="seat available" data-type="standard" data-station="S15">S15</div>
+                                    <div class="seat available" data-type="standard" data-station="S16">S16</div>
+                                    <div class="seat available" data-type="standard" data-station="S17">S17</div>
+                                    <div class="seat available" data-type="standard" data-station="S18">S18</div>
+                                    <div class="seat available" data-type="standard" data-station="S19">S19</div>
+                                    <div class="seat available" data-type="standard" data-station="S20">S20</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-summary-box">
+                    <div class="seat-legend">
+                        <div class="legend-item"><span class="seat-key available"></span> Available</div>
+                        <div class="legend-item"><span class="seat-key selected"></span> Selected</div>
+                        <div class="legend-item"><span class="seat-key booked"></span> Booked (Unavailable)</div>
+                    </div>
+                    <div class="selection-details">
+                        <h4 style="color: var(--primary-color);">Your Selection:</h4>
+                        <p>Stations: <span id="selectedStations">None</span></p>
+                        <p>Total Hours: <span id="totalHours">1</span></p>
+                        <div class="total-price-display">
+                            <p>Total Price: <span id="totalPrice">RM 0.00</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-half contact-info-booking" style="margin-top: 30px;">
+                    <h3 style="text-align: center; margin-bottom: 25px; color: var(--text-color);">Your Details</h3>
+                    <div class="form-group">
+                        <label for="name">Your Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Smith">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john.smith@example.com">
+                    </div>
+                    
+                    <button type="submit" class="booking-submit-btn">
+                        <i class="fas fa-check-circle"></i> Confirm Reservation & Calculate Final Price
+                    </button>
+                    <p class="secondary-info" style="margin-top: 15px; font-size: 0.9em;">
+                        Note: You can select multiple Standard/Premium PCs, but only one Private Room per booking.
+                    </p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p class="footer-copyright">&copy; 2025 Varsity Cyber Café. All rights reserved.</p>
+        <div class="footer-social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Define Pricing Rates (RM per hour)
+        const HOURLY_RATES = {
+            standard: 4.00,  // RM 4 for 1 hour
+            premium: 7.00,   // RM 7 for 1 hour
+            'team-room': 35.00 // RM 35 for 1 hour (Private Room flat rate)
+        };
+
+        let selectedStations = []; // Stores station IDs (e.g., 'S01', 'P03', 'TRA')
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const seats = document.querySelectorAll('.seat:not(.booked)');
+            const rooms = document.querySelectorAll('.room-unit:not(.booked)');
+            
+            // Select the new select elements
+            const durationSelect = document.getElementById('duration');
+            const timeSelect = document.getElementById('time');
+            
+            const totalHoursDisplay = document.getElementById('totalHours');
+            const selectedStationsDisplay = document.getElementById('selectedStations');
+            const totalPriceDisplay = document.getElementById('totalPrice');
+            const bookingForm = document.getElementById('bookingForm');
+            
+            
+            // --- Generator Functions for Dropdown Options ---
+            
+            function generateTimeSlots() {
+                // Time slots from 10am until 2am (next day)
+                const requiredTimes = [
+                    { value: "10:00", text: "10am" },
+                    { value: "11:00", text: "11am" },
+                    { value: "12:00", text: "12pm" },
+                    { value: "13:00", text: "1pm" },
+                    { value: "14:00", text: "2pm" },
+                    { value: "15:00", text: "3pm" },
+                    { value: "16:00", text: "4pm" },
+                    { value: "17:00", text: "5pm" },
+                    { value: "18:00", text: "6pm" },
+                    { value: "19:00", text: "7pm" },
+                    { value: "20:00", text: "8pm" },
+                    { value: "21:00", text: "9pm" },
+                    { value: "22:00", text: "10pm" },
+                    { value: "23:00", text: "11pm" },
+                    { value: "00:00", text: "12am" }, // Midnight
+                    { value: "01:00", text: "1am" },
+                    { value: "02:00", text: "2am" }
+                ];
+
+                requiredTimes.forEach(time => {
+                    const option = document.createElement('option');
+                    option.value = time.value;
+                    option.textContent = time.text;
+                    timeSelect.appendChild(option);
+                });
+            }
+
+            function generateDurationOptions() {
+                const maxDuration = 12; // 1 hour to 12 hours
+                for (let i = 1; i <= maxDuration; i++) {
+                    const option = document.createElement('option');
+                    option.value = i;
+                    option.textContent = `${i} Hour${i > 1 ? 's' : ''}`;
+                    durationSelect.appendChild(option);
+                }
+            }
+            
+            // --- Initialization ---
+            generateTimeSlots();
+            generateDurationOptions();
+            
+            // Set default selections
+            timeSelect.value = "10:00"; 
+            durationSelect.value = "1"; 
+
+
+            // --- Booking Filter Bar Logic ---
+            
+            // Add event listeners to the new select elements
+            timeSelect.addEventListener('change', updateSummary);
+            durationSelect.addEventListener('change', updateSummary);
+
+
+            // Function to calculate and update the summary
+            function updateSummary() {
+                // Read value directly from the select element
+                const duration = parseFloat(durationSelect.value) || 0; 
+                let totalHourlyRate = 0;
+                let stationList = [];
+
+                selectedStations.forEach(stationId => {
+                    const element = document.querySelector(`[data-station="${stationId}"]`);
+                    const type = element.getAttribute('data-type');
+                    
+                    // Add rate based on type
+                    if (HOURLY_RATES[type]) {
+                        totalHourlyRate += HOURLY_RATES[type];
+                    }
+                    
+                    // Format station name for display
+                    if (type === 'team-room') {
+                        stationList.push(`${stationId} (Private Room)`);
+                    } else if (type === 'premium') {
+                        stationList.push(`${stationId} (Premium)`);
+                    } else if (type === 'standard') {
+                        stationList.push(`${stationId} (Standard)`);
+                    } else {
+                        stationList.push(stationId);
+                    }
+                });
+
+                // Calculate Final Price
+                const totalPrice = totalHourlyRate * duration;
+
+                // Update HTML Summary
+                selectedStationsDisplay.textContent = stationList.length > 0 ? stationList.join(', ') : 'None';
+                totalHoursDisplay.textContent = duration;
+                totalPriceDisplay.textContent = 'RM ' + totalPrice.toFixed(2);
+            }
+
+
+            // --- Seat Selection Logic (Individual PC - Step 1) ---
+            seats.forEach(seat => {
+                seat.addEventListener('click', function() {
+                    const stationId = this.getAttribute('data-station');
+
+                    // Check for mixed room/seat booking
+                    const isRoomSelected = selectedStations.some(id => 
+                        document.querySelector(`[data-station="${id}"]`).getAttribute('data-type') === 'team-room');
+                    if (isRoomSelected) {
+                        alert('You cannot mix individual PC bookings with Private Room bookings. Please clear your room selection first.');
+                        return;
+                    }
+
+                    if (this.classList.contains('selected')) {
+                        this.classList.remove('selected');
+                        selectedStations = selectedStations.filter(id => id !== stationId);
+                    } else {
+                        this.classList.add('selected');
+                        selectedStations.push(stationId);
+                    }
+                    updateSummary(); // Recalculate price on selection change
+                });
+            });
+
+            // --- Room Selection Logic (Private Room - Step 1) ---
+            rooms.forEach(room => {
+                room.addEventListener('click', function() {
+                    const stationId = this.getAttribute('data-station');
+
+                    // Check for mixed room/seat booking
+                    const isPCSelected = selectedStations.some(id => 
+                        document.querySelector(`[data-station="${id}"]`).getAttribute('data-type') !== 'team-room');
+                    if (isPCSelected) {
+                        alert('You cannot mix Private Room bookings with individual PC bookings. Please clear your PC selection first.');
+                        return;
+                    }
+
+                    if (this.classList.contains('selected')) {
+                        this.classList.remove('selected');
+                        selectedStations = selectedStations.filter(id => id !== stationId);
+                    } else {
+                        // Only one room can be selected at a time
+                        rooms.forEach(r => r.classList.remove('selected'));
+                        selectedStations = []; 
+                        
+                        this.classList.add('selected');
+                        selectedStations.push(stationId);
+                    }
+                    updateSummary(); // Recalculate price on selection change
+                });
+            });
+
+            
+            // Set today's date as default
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date').setAttribute('min', today);
+            document.getElementById('date').value = today;
+
+
+            // --- Form Submission Logic (Step 2 & 3) ---
+            bookingForm.addEventListener('submit', function(event) {
+                event.preventDefault(); 
+                
+                const duration = parseFloat(durationSelect.value);
+                const time = timeSelect.value;
+                
+                // Validation
+                if (selectedStations.length === 0) {
+                    alert('🛑 Please select at least one station or room to proceed with your reservation (Step 1).');
+                    return;
+                }
+                if (!document.getElementById('name').value || !document.getElementById('email').value) {
+                    alert('🛑 Please fill in your Full Name and Email before submitting.');
+                    return;
+                }
+                if (duration <= 0 || isNaN(duration)) {
+                    alert('🛑 Please select a valid booking duration (1-12 hours).');
+                    return;
+                }
+                if (!time) {
+                    alert('🛑 Please select a time slot to proceed.');
+                    return;
+                }
+
+
+                // Collect final data
+                const finalDetails = {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    date: document.getElementById('date').value,
+                    time: timeSelect.options[timeSelect.selectedIndex].textContent, // Get the display text
+                    duration: duration + ' hours',
+                    stations: selectedStationsDisplay.textContent,
+                    totalPrice: totalPriceDisplay.textContent
+                };
+
+                // Confirmation Alert (Step 3: Display all details including price)
+                alert('✅ Reservation Confirmation Successful! (Step 3)\\n\\n' +
+                      '==========================================\\n' +
+                      '🧑‍💻 Name: ' + finalDetails.name + '\\n' +
+                      '📧 Email: ' + finalDetails.email + '\\n' +
+                      '📅 Date/Time: ' + finalDetails.date + ' at ' + finalDetails.time + '\\n' +
+                      '🖥️ Stations Booked: ' + finalDetails.stations + '\\n' +
+                      '⏱️ Duration: ' + finalDetails.duration + '\\n' +
+                      '💰 TOTAL PRICE: ' + finalDetails.totalPrice + '\\n' +
+                      '==========================================\\n' +
+                      'We will confirm availability shortly!');
+                
+                // In a real application, you'd send this data to a server
+            });
+            
+            // Initial summary calculation after defaults are set
+            updateSummary();
+        });
+    </script>
+    </body>
+</html>
